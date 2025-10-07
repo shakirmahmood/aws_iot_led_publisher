@@ -63,7 +63,7 @@ Now, update the `config.json` file with correct paths:
 Example
 ```bash
 {
-  "endpoint": "a1abc123xyz-ats.iot.us-east-1.amazonaws.com",
+  "aws_endpoint": "a1abc123xyz-ats.iot.us-east-1.amazonaws.com",
   "root_ca_path": "certs/AmazonRootCA1.pem",
   "cert_path": "certs/device-certificate.pem.crt",
   "private_key_path": "certs/device-private.pem.key",
@@ -71,6 +71,14 @@ Example
   "topic": "home/led/status"
 }
 ```
+
+To find the aws_enpoint:
+1. On the AWS console, Search the **iot core** in the search bar
+1. Select the **IoT Core** from the services
+1. In the left navbar, click on the **Domain configurations**
+1. Copy the **Domain name** and paste in the **aws_endpoint** here
+
+<br/>
 
 **Tip**: Add certs/ and config.json to your .gitignore file to keep sensitive data private.
 
