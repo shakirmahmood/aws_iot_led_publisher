@@ -41,6 +41,8 @@ project/
 In the project root, create a directory named `certs` and place your AWS IoT device certificates in it.
 
 Now, update the `config.json` file with correct paths:
+
+Example
 ```bash
 {
   "endpoint": "a1abc123xyz-ats.iot.us-east-1.amazonaws.com",
