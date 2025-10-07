@@ -18,8 +18,26 @@ This project reads the **LED status** from a Raspberry Pi and publishes it to **
 
 ## Installation
 
-First, make sure `pip` is up to date, then install dependencies:
+Before installing dependencies, it is recommended to create and activate a virtual environment to keep your setup isolated.
 
+### 1. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 2. Activate the Virtual Environment
+#### On Windows:
+```bash
+venv\Scripts\activate
+```
+
+#### On macOS/Linux:
+```bash
+source venv/bin/activate
+```
+
+#### 3. Upgrade pip and Install Dependencies
 ```bash
 python -m pip install --upgrade pip
 pip install AWSIoTPythonSDK RPi.GPIO
